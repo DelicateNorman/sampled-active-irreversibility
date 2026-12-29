@@ -1,0 +1,7 @@
+L 20 frozen comparison in [625, 635] / 1000
+L 40 frozen comparison in [613, 633] / 1000
+L 80 frozen comparison in [601, 639] / 1000
+rejected 15
+absolute moments 0 through 10 match, leading coefficient 5/24
+one-flip integrals match, bridge separation lower bound 0.65033585966883
+10 stationary log-sum integrals agree to absolute tolerance 1e-42
